@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévia</title></head>
+<body style="margin:0;background:#030812;color:#7fe7ff;font:500 16px system-ui;display:grid;place-items:center;height:100vh">
+Preparando a prévia…
+<script>
+// Roda o site gerado isolado do Jarvis (sem acesso às suas chaves). O pai manda o HTML uma vez; cada novo site recarrega esta página.
+addEventListener("message", function (e) {
+  if (e.source !== parent || !e.data || typeof e.data.html !== "string") return;
+  document.open(); document.write(e.data.html); document.close();
+}, { once: true });
+parent.postMessage({ previaPronta: true }, "*");
+</script>
+</body></html>
