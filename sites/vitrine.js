@@ -1,0 +1,1 @@
+{const f=document.getElementById('f'),o=document.getElementById('o'),a=document.getElementById('a');o.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of o.children)x.setAttribute('aria-pressed',x===b);f.src=b.dataset.u+'/';a.href=b.dataset.u+'/'})}
