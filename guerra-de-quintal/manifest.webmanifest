@@ -1,0 +1,18 @@
+{
+  "name": "Guerra de Quintal",
+  "short_name": "Quintal",
+  "description": "Jogo de tiro com a câmera do celular, pra jogar com os amigos.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1595dc",
+  "theme_color": "#1595dc",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icones/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

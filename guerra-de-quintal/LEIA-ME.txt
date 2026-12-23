@@ -1,0 +1,38 @@
+GUERRA DE QUINTAL
+
+COMO COLOCAR NO AR (a câmera do celular só funciona em endereço https)
+
+  Mais rápido: abra https://app.netlify.com/drop ou https://cloudflare.com/drop
+  e arraste esta pasta inteira. Sai um link na hora. Entre na conta gratuita e
+  reivindique o site, senão ele expira.
+
+  GitHub Pages: suba os arquivos num repositório e ligue em Settings > Pages.
+
+Testar no computador: rode  npx serve  dentro da pasta e abra http://localhost:3000
+
+TELÃO
+  Numa TV ou notebook, abra o jogo, digite o código da sala e toque em Telão.
+
+INSTALAR COMO APLICATIVO
+  No Android aparece o botão Instalar no celular. No iPhone: Compartilhar >
+  Adicionar à Tela de Início. Depois da primeira vez, o treino abre sem internet.
+  Se trocar algum arquivo da pasta libs, mude a VERSAO no começo do sw.js.
+
+ONDE MEXER
+  js/dados.js   armas, dano, classes, habilidades, modos, prêmios das caixas,
+                pinturas e níveis
+  js/visao.js   reconhecimento da pessoa, partes do corpo e cor da camiseta
+  js/rede.js    salas em tempo real
+  js/cena.js    armas 3D, pombos e quintal
+  js/jogo.js    regras, telas e controles
+  js/som.js     sons
+
+SERVIDOR DAS SALAS
+  O jogo usa corretores MQTT públicos e gratuitos (EMQX e HiveMQ), os dois
+  ao mesmo tempo. Servem bem pra jogar com amigos, mas não têm garantia.
+  Se for lançar pra muita gente, crie o seu e troque a lista CORRETORES em js/rede.js,
+  ou teste com  ?rede=wss://seu-servidor/mqtt  no fim do endereço.
+
+LICENÇAS DE TERCEIROS (pasta libs)
+  TensorFlow.js e MoveNet (Apache 2.0), three.js (MIT), qrcode-generator (MIT),
+  fontes Bowlby One e Rubik (SIL OFL).
